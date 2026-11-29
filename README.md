@@ -1,16 +1,18 @@
-## Hi there 👋
+# Liam Mazur
 
-<!--
-**Mail-Runner/mail-runner** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Geographic Information Science graduate student at Clark University. Background in archaeology and social studies education, now focused on spatial analysis, remote sensing, and making spatial data understandable for public audiences.
 
-Here are some ideas to get you started:
+## Current focus
+- Remote sensing and land change modeling (TerrSet, Google Earth Engine)
+- Forest monitoring and REDD+ applications
+- Geodatabase design and spatial analysis in PostGIS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+- **[Drone Survey Sample Design Tool](link)**: R package for creating representative drone survey sample sites.
+- **[CWSAC Battlefields Database](link)**: Relational geodatabase in PostgreSQL based on battlefield data from Civil War Sites Advisory Commission.
+
+## Skills
+Python · R · SQL · PostgreSQL/PostGIS · ArcGIS Pro · TerrSet · Google Earth Engine · Git
+
+## Contact
+[LinkedIn](linkedin.com/in/liammazur) · [Email](mailto:liammazur01@gmail.com)
