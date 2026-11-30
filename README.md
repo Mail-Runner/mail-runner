@@ -9,7 +9,7 @@ Geographic Information Science graduate student at Clark University. Background 
 
 ## Featured projects
 - **[Drone Survey Sample Design Tool](link)**: R package for creating representative drone survey sample sites.
-- **[CWSAC Battlefields Database](link)**: Relational geodatabase in PostgreSQL based on battlefield data from Civil War Sites Advisory Commission.
+- **[CWSAC Battlefields Database](https://github.com/Mail-Runner/civil_war_battlefields_database)**: Relational geodatabase in PostgreSQL based on battlefield data from Civil War Sites Advisory Commission.
 
 ## Skills
 Python · R · SQL · PostgreSQL/PostGIS · ArcGIS Pro · TerrSet · Google Earth Engine · Git
