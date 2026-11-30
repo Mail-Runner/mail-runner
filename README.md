@@ -8,7 +8,7 @@ Geographic Information Science graduate student at Clark University. Background 
 - Geodatabase design and spatial analysis in PostGIS
 
 ## Featured projects
-- **[Drone Survey Sample Design Tool](link)**: R package for creating representative drone survey sample sites.
+- **[Drone Survey Sample Design Tool](http://github.com/Mail-Runner/dronesampletool)**: R package for creating representative drone survey sample sites.
 - **[CWSAC Battlefields Database](https://github.com/Mail-Runner/civil_war_battlefields_database)**: Relational geodatabase in PostgreSQL based on battlefield data from Civil War Sites Advisory Commission.
 
 ## Skills
